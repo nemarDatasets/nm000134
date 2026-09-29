@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Alljoined-1.6M",
-  "description": "Alljoined-1.6M is a large-scale EEG dataset capturing neural responses to rapid serial visual presentation (RSVP) of natural images from the THINGS database, recorded using a consumer-grade 32-channel EMOTIV FLEX2 system. Twenty healthy adults completed four sessions each, yielding over 1.6 million visual stimulus trials with an interleaved oddball detection task. The dataset was designed to evaluate whether affordable, consumer-grade EEG hardware can support deep learning-based brain-computer interface and semantic decoding research comparable to costly research-grade systems.",
-  "methods_description": "EEG was recorded with a 32-channel EMOTIV FLEX2 system (sintered Ag/AgCl gel electrodes, wireless Bluetooth 5.2) at 256 Hz, using an extended 10-20 montage focused on occipital/visual regions, with built-in dual 50/60 Hz notch filtering. Participants viewed a rapid serial visual presentation paradigm (100 ms image, 100 ms blank) drawn from 16,740 THINGS database images, performing an orthogonal oddball detection task (button press for Woody character catch trials, ~6% of sequences) across four sessions of 19 runs each.",
+  "description": "Alljoined-1.6M is a large-scale EEG dataset of neural responses to rapid serial visual presentation of natural images from the THINGS database. It was recorded with a consumer-grade 32-channel EMOTIV FLEX2 system in 20 adult participants over four sessions each, yielding more than 1.6 million trials. The dataset was built to test whether deep-learning-based brain-computer interface and semantic decoding research can be done with affordable EEG hardware.",
+  "methods_description": "Participants viewed images for 100 ms followed by 100 ms of blank screen in an RSVP paradigm, with an orthogonal oddball detection task (button press on Woody character catch trials). EEG was recorded at 256 Hz with 32 Ag/AgCl gel electrodes in an extended 10-20 montage centered on occipital and visual regions. Each session had 19 blocks of about 5 minutes. Data were exported as EDF and converted to BIDS with MNE-BIDS.",
   "license": "CC-BY-NC-ND-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,29 +18,25 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "rapid serial visual presentation"
+      "term": "EEG"
     },
     {
       "term": "consumer-grade EEG"
     },
     {
-      "term": "visual object recognition"
+      "term": "brain-computer interface"
     },
     {
-      "term": "THINGS database"
+      "term": "rapid serial visual presentation"
     },
     {
-      "term": "oddball paradigm"
+      "term": "visual decoding"
+    },
+    {
+      "term": "THINGS"
+    },
+    {
+      "term": "natural images"
     }
   ],
   "related_identifiers": [
@@ -53,11 +49,6 @@
       "identifier": "https://github.com/nemarDatasets/nm000134",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.82901/nemar.nm000134",
-      "identifier_type": "DOI",
-      "relation_type": "IsVersionOf"
     },
     {
       "identifier": "https://nemar.org/dataset/nm000134",
